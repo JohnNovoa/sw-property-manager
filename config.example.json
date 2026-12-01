@@ -1,0 +1,42 @@
+{
+  "_readme": "Copy to config.json (next to the .exe) or pass --config <file>, or set SWPM_CONFIG. Every key is optional. Relative paths are resolved against this file's folder. Paths accept {DESKTOP}, %VARIABLES% and ~.",
+
+  "_property_file": "Property Tab Builder file (.prtprp) that defines the part properties. Its lists become the dropdowns.",
+  "property_file": "C:\\SolidWorks Standards\\Property Tabs\\Part.prtprp",
+
+  "_properties": "Which properties to offer, in this order. Empty = every editable control of the file (read-only and SW-linked ones such as Material/Weight are always left out).",
+  "properties": [],
+
+  "assemblies": {
+    "_property_file": "Property Tab Builder file for assemblies (.asmprp). Empty = use the same file as parts.",
+    "property_file": "C:\\SolidWorks Standards\\Property Tabs\\Assembly.asmprp",
+    "properties": [],
+    "_fixed_values": "Values every assembly must have. When an assembly is loaded with a different value, the change is proposed (amber) and written on Apply.",
+    "fixed_values": {}
+  },
+
+  "_group_by_property": "Adds a 'Same <property>' quick select: click a file, then select every file with the same value (e.g. every Fastener). Empty = no button.",
+  "group_by_property": "PartType",
+
+  "file_filter": {
+    "_readme": "Optional naming rule (regular expressions on the file name). Empty = accept any .SLDPRT / .SLDASM.",
+    "part_regex": "",
+    "assembly_regex": ""
+  },
+
+  "_material_folders": "Folders searched (recursively) for .sldmat material databases.",
+  "material_folders": [
+    "C:\\SolidWorks Standards\\Materials",
+    "C:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\lang\\english\\sldmaterials"
+  ],
+
+  "logs_folder": "%LOCALAPPDATA%\\sw-property-manager\\logs",
+
+  "branding": {
+    "app_title": "SW Property Manager",
+    "logo_path": "",
+    "icon_path": "",
+    "font_family": "",
+    "colors": {}
+  }
+}

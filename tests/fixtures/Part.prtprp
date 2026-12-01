@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CPTemplate>
+  <AppVersion>31</AppVersion>
+  <CPSheet>
+    <MessageBox>Part properties
+Fields marked with * are required.</MessageBox>
+    <GroupBox Label="Identification" PropName="GroupIdentification" DefaultState="Expanded">
+      <Control Label="Description (part name) *" PropName="Description" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+      <Control Label="Project (project name) *" PropName="ProjectName" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+      <Control Label="Project (project code) *" PropName="ProjectCode" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+    </GroupBox>
+    <GroupBox Label="Classification" PropName="GroupClassification" DefaultState="Expanded">
+      <Control Label="Part type *" PropName="PartType" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="False">
+        <Data Path="" SourceType="List">
+          <Item>Manufactured</Item>
+          <Item>Purchased</Item>
+          <Item>Fastener</Item>
+          <Item>Electrical</Item>
+          <Item>Consumable</Item>
+        </Data>
+      </Control>
+      <Control Label="Material class *" PropName="MaterialClass" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="False">
+        <Data Path="" SourceType="List">
+          <Item>Metal</Item>
+          <Item>Plastic</Item>
+          <Item>Composite</Item>
+          <Item>Elastomer</Item>
+          <Item>Wood</Item>
+          <Item>Other</Item>
+        </Data>
+      </Control>
+      <Control Label="Manufacturing process *" PropName="ManufacturingProcess" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="False">
+        <Data Path="" SourceType="List">
+          <Item>Laser Cut</Item>
+          <Item>Sheet Metal Bending</Item>
+          <Item>CNC Milling</Item>
+          <Item>CNC Turning</Item>
+          <Item>Welding</Item>
+          <Item>Casting</Item>
+          <Item>3D Print FDM</Item>
+          <Item>3D Print SLA</Item>
+          <Item>3D Print SLS</Item>
+          <Item>Injection Molding</Item>
+          <Item>Composite Layup</Item>
+          <Item>Silicone Molding</Item>
+          <Item>Purchased</Item>
+          <Item>N/A</Item>
+        </Data>
+      </Control>
+      <Control Label="Finish" PropName="Finish" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="True">
+        <Data Path="" SourceType="List">
+          <Item>None</Item>
+          <Item>Anodized</Item>
+          <Item>Black Anodized</Item>
+          <Item>Powder Coated</Item>
+          <Item>Painted</Item>
+          <Item>Zinc Plated</Item>
+          <Item>Black Oxide</Item>
+          <Item>Polished</Item>
+          <Item>Sandblasted</Item>
+          <Item>Raw</Item>
+        </Data>
+      </Control>
+    </GroupBox>
+    <GroupBox Label="Approval" PropName="GroupApproval" DefaultState="Expanded">
+      <Control Label="Drawn by *" PropName="DrawnBy" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="True">
+        <Data Path="" SourceType="List">
+          <Item>AB</Item>
+          <Item>CD</Item>
+          <Item>EF</Item>
+        </Data>
+      </Control>
+      <Control Label="Checked by" PropName="CheckedBy" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="True">
+        <Data Path="" SourceType="List">
+          <Item>AB</Item>
+          <Item>CD</Item>
+          <Item>EF</Item>
+        </Data>
+      </Control>
+      <Control Label="Approved by" PropName="ApprovedBy" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="True">
+        <Data Path="" SourceType="List">
+          <Item>AB</Item>
+          <Item>CD</Item>
+          <Item>EF</Item>
+        </Data>
+      </Control>
+    </GroupBox>
+    <GroupBox Label="Purchased parts" PropName="GroupPurchased" DefaultState="Collapsed">
+      <Control Label="Supplier" PropName="Supplier" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+      <Control Label="Supplier part no." PropName="SupplierPartNo" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+    </GroupBox>
+    <GroupBox Label="Notes" PropName="GroupNotes" DefaultState="Collapsed">
+      <Control Label="Notes" PropName="Notes" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+    </GroupBox>
+    <GroupBox Label="Lifecycle (written by PDM if used)" PropName="GroupLifecycle" DefaultState="Collapsed">
+      <Control Label="Revision *" PropName="Revision" ApplyTo="Global" Type="TextBox" ReadOnly="False" DefaultValue="" Mode="Text" />
+      <Control Label="Status" PropName="Status" ApplyTo="Global" Type="ComboBox" ReadOnly="False" UserDefineable="False">
+        <Data Path="" SourceType="List">
+          <Item>In Work</Item>
+          <Item>In Review</Item>
+          <Item>Released</Item>
+          <Item>Obsolete</Item>
+        </Data>
+      </Control>
+    </GroupBox>
+    <GroupBox Label="Automatic (do not edit)" PropName="GroupAutomatic" DefaultState="Collapsed">
+      <Control Label="Material" PropName="Material" ApplyTo="Config" Type="TextBox" ReadOnly="True" DefaultValue="SW-Material" Mode="SWProperty" />
+      <Control Label="Weight" PropName="Weight" ApplyTo="Config" Type="TextBox" ReadOnly="True" DefaultValue="SW-Mass" Mode="SWProperty" />
+    </GroupBox>
+  </CPSheet>
+</CPTemplate>

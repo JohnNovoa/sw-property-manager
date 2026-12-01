@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bas text eol=crlf
+*.swp binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+*.prtprp text eol=crlf
+*.png binary
+*.ico binary

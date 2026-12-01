@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mstns:materials xmlns:mstns="http://www.solidworks.com/sldmaterials" version="2008.03">
+  <classification name="Steel">
+    <material name="AISI 304" matid="1" />
+    <material name="1023 Carbon Steel Sheet (SS)" matid="2" />
+  </classification>
+  <classification name="Aluminium Alloys">
+    <material name="6061-T6 (SS)" matid="3" />
+  </classification>
+</mstns:materials>
